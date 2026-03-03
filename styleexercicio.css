@@ -1,0 +1,29 @@
+body{
+    background-color: rgb(255, 204, 108);
+}
+
+h1{
+    color: brown;
+    font-size: 50px;
+}
+
+/*usando borda*/
+
+h3{
+    color: brown;
+    border-style: groove;
+    border-color: brown;
+    border-width: 8px;
+    width: 130px;
+}
+
+.subtitulo{
+    background-color: orange;
+    font-size:24px;
+}
+/*chamar id é com # */
+#rodape{
+    background-color: brown;
+    width: 200px;
+    font-size: 30px;
+}

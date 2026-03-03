@@ -1,0 +1,22 @@
+body{
+    background-color: cadetblue;
+}
+h1{
+    color: aliceblue;
+}
+#subtitulo{
+    color: yellow
+}
+ul{
+    color: white;
+}
+h3{
+    color: black;
+    border-style: solid;
+    background-color: yellow;
+}
+
+.grifar{
+    color: red;
+}
+
